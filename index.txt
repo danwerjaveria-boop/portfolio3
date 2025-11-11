@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Javeria Danwer - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3B82F6",
+                        "background-light": "#FFFFFF",
+                        "background-dark": "#111827",
+                        "text-light": "#6B7280",
+                        "text-dark": "#D1D5DB",
+                        "accent": "#EFF6FF",
+                        "accent-dark": "#1F2937"
+                    },
+                    fontFamily: {
+                        "display": ["Poppins", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.75rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        .section-divider {
+            height: 1px;
+            width: 100%;
+            background-image: linear-gradient(to right, transparent, #E5E7EB, transparent);
+        }
+        .dark .section-divider {
+            background-image: linear-gradient(to right, transparent, #374151, transparent);
+        }
+        .profile-highlight {
+            background: linear-gradient(135deg, #3B82F6 0%, #8B5CF6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .profile-image {
+            border: 4px solid #EFF6FF;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .dark .profile-image {
+            border-color: #1F2937;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-lg border-b border-solid border-gray-100 dark:border-gray-800 px-4 sm:px-10 py-4 w-full">
+                <div class="flex items-center gap-3 text-gray-900 dark:text-white">
+                    <div class="size-9 text-primary flex items-center justify-center rounded-full bg-accent dark:bg-accent-dark">
+                        <span class="material-symbols-outlined text-xl">colors_spark</span>
+                    </div>
+                    <h2 class="text-xl font-bold leading-tight tracking-[-0.015em]">Javeria Danwer</h2>
+                </div>
+                <div class="hidden md:flex flex-1 justify-end items-center gap-6">
+                    <div class="flex items-center gap-6">
+                        <a class="text-sm font-medium leading-normal text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#home">Home</a>
+                        <a class="text-sm font-medium leading-normal text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#profile">Profile</a>
+                        <a class="text-sm font-medium leading-normal text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#experience">Experience</a>
+                        <a class="text-sm font-medium leading-normal text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#skills">Skills</a>
+                        <a class="text-sm font-medium leading-normal text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#education">Education</a>
+                    </div>
+                </div>
+                <button class="md:hidden p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </header>
+            <main class="flex flex-col items-center w-full">
+                <div class="layout-content-container flex flex-col max-w-4xl flex-1 w-full px-4">
+                    <section class="py-20 md:py-32" id="home">
+                        <div class="@container">
+                            <div class="flex flex-col-reverse gap-8 @[864px]:flex-row @[864px]:gap-16 items-center">
+                                <div class="flex flex-col gap-8 text-center @[864px]:text-left @[864px]:justify-center">
+                                    <div class="flex flex-col gap-4">
+                                        <h1 class="text-gray-900 dark:text-white text-4xl font-bold leading-tight tracking-[-0.033em] @[480px]:text-5xl">Hello, I'm <span class="profile-highlight">Javeria Danwer</span></h1>
+                                        <p class="text-lg font-normal leading-relaxed text-text-light dark:text-gray-400 max-w-lg mx-auto @[864px]:mx-0">Creative and detail-oriented Graphic & UI/UX Designer with a passion for crafting clean, user-focused designs.</p>
+                                    </div>
+                                    <div class="flex-wrap gap-4 flex justify-center @[864px]:justify-start">
+                                        <a href="#contact">
+                                            <button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-6 bg-primary text-white text-base font-semibold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity">
+                                                <span class="truncate">Get in Touch</span>
+                                            </button>
+                                        </a>
+                                        <a href="#profile">
+                                            <button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-6 bg-white dark:bg-gray-800 text-primary text-base font-semibold leading-normal tracking-[0.015em] border border-primary hover:bg-accent dark:hover:bg-accent-dark transition-colors">
+                                                <span class="truncate">View Profile</span>
+                                            </button>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="w-full max-w-[280px] sm:max-w-xs mx-auto bg-center bg-no-repeat aspect-square bg-cover rounded-full @[864px]:w-full @[864px]:max-w-xs profile-image" data-alt="Professional headshot of Javeria Danwer" style='background-image: url("https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80");'></div>
+                            </div>
+                        </div>
+                    </section>
+                    <div class="section-divider"></div>
+                    <section class="py-16 md:py-24" id="profile">
+                        <div class="flex flex-col gap-4 text-center items-center">
+                            <span class="text-primary font-semibold">Profile</span>
+                            <h2 class="text-gray-900 dark:text-white text-3xl font-bold leading-tight tracking-[-0.015em]">Professional Profile</h2>
+                            <p class="text-text-light dark:text-gray-400 text-base font-normal leading-relaxed max-w-2xl">Creative and detail-oriented Graphic & UI/UX Designer with a passion for crafting clean, user-focused designs. Skilled in bringing ideas to life through visuals that combine functionality and aesthetics.</p>
+                        </div>
+                        <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+                            <div class="bg-accent/60 dark:bg-accent-dark/60 p-8 rounded-xl">
+                                <div class="flex items-center gap-4 mb-6">
+                                    <div class="flex size-12 items-center justify-center rounded-full bg-white dark:bg-gray-700 text-primary">
+                                        <span class="material-symbols-outlined text-2xl">design_services</span>
+                                    </div>
+                                    <h3 class="text-xl font-semibold text-gray-800 dark:text-white">Design Philosophy</h3>
+                                </div>
+                                <p class="text-text-light dark:text-gray-400">I believe in creating designs that are not only visually appealing but also functional and user-centered. Every element should serve a purpose and enhance the user experience.</p>
+                            </div>
+                            <div class="bg-accent/60 dark:bg-accent-dark/60 p-8 rounded-xl">
+                                <div class="flex items-center gap-4 mb-6">
+                                    <div class="flex size-12 items-center justify-center rounded-full bg-white dark:bg-gray-700 text-primary">
+                                        <span class="material-symbols-outlined text-2xl">target</span>
+                                    </div>
+                                    <h3 class="text-xl font-semibold text-gray-800 dark:text-white">Career Goals</h3>
+                                </div>
+                                <p class="text-text-light dark:text-gray-400">I aim to continue growing as a designer, working on challenging projects that push creative boundaries while delivering meaningful solutions for users and businesses alike.</p>
+                            </div>
+                            <div class="bg-accent/60 dark:bg-accent-dark/60 p-8 rounded-xl">
+                                <div class="flex items-center gap-4 mb-6">
+                                    <div class="flex size-12 items-center justify-center rounded-full bg-white dark:bg-gray-700 text-primary">
+                                        <span class="material-symbols-outlined text-2xl">diversity_3</span>
+                                    </div>
+                                    <h3 class="text-xl font-semibold text-gray-800 dark:text-white">Collaboration Approach</h3>
+                                </div>
+                                <p class="text-text-light dark:text-gray-400">I thrive in collaborative environments where ideas can be shared freely. I value open communication and believe the best designs emerge from teamwork and diverse perspectives.</p>
+                            </div>
+                            <div class="bg-accent/60 dark:bg-accent-dark/60 p-8 rounded-xl">
+                                <div class="flex items-center gap-4 mb-6">
+                                    <div class="flex size-12 items-center justify-center rounded-full bg-white dark:bg-gray-700 text-primary">
+                                        <span class="material-symbols-outlined text-2xl">trending_up</span>
+                                    </div>
+                                    <h3 class="text-xl font-semibold text-gray-800 dark:text-white">Continuous Learning</h3>
+                                </div>
+                                <p class="text-text-light dark:text-gray-400">Dedicated to staying current with design trends and technologies. I regularly participate in workshops and online courses to expand my skill set and bring fresh ideas to my work.</p>
+                            </div>
+                        </div>
+                    </section>
+                    <div class="section-divider"></div>
+                    <section class="py-16 md:py-24" id="about">
+                        <div class="flex flex-col gap-4 text-center items-center">
+                            <span class="text-primary font-semibold">About</span>
+                            <h2 class="text-gray-900 dark:text-white text-3xl font-bold leading-tight tracking-[-0.015em]">A Little Bit About Me</h2>
+                            <p class="text-text-light dark:text-gray-400 text-base font-normal leading-relaxed max-w-2xl">Creative and detail-oriented Graphic & UI/UX Designer with a passion for crafting clean, user-focused designs. Skilled in bringing ideas to life through visuals that combine functionality and aesthetics. Dedicated to continuous learning and innovation in digital design.</p>
+                        </div>
+                        <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                            <div class="flex flex-col items-center gap-3 bg-accent/60 dark:bg-accent-dark/60 p-6 rounded-lg">
+                                <div class="flex size-12 items-center justify-center rounded-full bg-white dark:bg-gray-700 text-primary"><span class="material-symbols-outlined text-3xl">mail</span></div>
+                                <h3 class="font-semibold text-gray-800 dark:text-white">Email</h3>
+                                <p class="text-sm">javeria.danwer@example.com</p>
+                            </div>
+                            <div class="flex flex-col items-center gap-3 bg-accent/60 dark:bg-accent-dark/60 p-6 rounded-lg">
+                                <div class="flex size-12 items-center justify-center rounded-full bg-white dark:bg-gray-700 text-primary"><span class="material-symbols-outlined text-3xl">phone_iphone</span></div>
+                                <h3 class="font-semibold text-gray-800 dark:text-white">Phone</h3>
+                                <p class="text-sm">+92 300 1234567</p>
+                            </div>
+                            <div class="flex flex-col items-center gap-3 bg-accent/60 dark:bg-accent-dark/60 p-6 rounded-lg">
+                                <div class="flex size-12 items-center justify-center rounded-full bg-white dark:bg-gray-700 text-primary"><span class="material-symbols-outlined text-3xl">location_on</span></div>
+                                <h3 class="font-semibold text-gray-800 dark:text-white">Location</h3>
+                                <p class="text-sm">Khairpur Mirs</p>
+                            </div>
+                        </div>
+                    </section>
+                    <div class="section-divider"></div>
+                    <section class="py-16 md:py-24" id="experience">
+                        <div class="flex flex-col gap-4 text-center items-center pb-12">
+                            <span class="text-primary font-semibold">Career</span>
+                            <h2 class="text-gray-900 dark:text-white text-3xl font-bold leading-tight tracking-[-0.015em]">Work Experience</h2>
+                        </div>
+                        <div class="relative flex flex-col gap-12">
+                            <div class="absolute left-4 top-4 bottom-4 w-0.5 bg-blue-100 dark:bg-gray-800"></div>
+                            <div class="flex items-start gap-6">
+                                <div class="z-10 flex size-8 items-center justify-center rounded-full bg-primary text-white">
+                                    <span class="material-symbols-outlined text-lg">work</span>
+                                </div>
+                                <div class="flex-1">
+                                    <p class="text-xs font-medium text-primary dark:text-blue-400">2018 – Present (2025)</p>
+                                    <h3 class="text-lg font-semibold text-gray-800 dark:text-white mt-1">Freelance Graphic Designer</h3>
+                                    <p class="text-sm text-text-light dark:text-gray-300">Remote</p>
+                                    <ul class="mt-2 text-sm text-text-light dark:text-gray-400 list-disc pl-5">
+                                        <li>Designed creative layouts, social media posts, and brand materials for various clients.</li>
+                                        <li>Created user-friendly UI concepts for websites and mobile apps using Figma.</li>
+                                        <li>Collaborated with clients to refine ideas and deliver professional-quality designs on time.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <div class="section-divider"></div>
+                    <section class="py-16 md:py-24" id="skills">
+                        <div class="flex flex-col gap-4 text-center items-center pb-12">
+                            <span class="text-primary font-semibold">Expertise</span>
+                            <h2 class="text-gray-900 dark:text-white text-3xl font-bold leading-tight tracking-[-0.015em]">Skills</h2>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                            <div class="bg-accent/60 dark:bg-accent-dark/60 p-6 rounded-lg border border-transparent hover:border-blue-200 dark:hover:border-blue-900 transition-colors">
+                                <h3 class="text-lg font-semibold text-gray-800 dark:text-white">Design Tools</h3>
+                                <p class="text-sm text-primary dark:text-blue-400 mt-1">Figma, Adobe InDesign</p>
+                            </div>
+                            <div class="bg-accent/60 dark:bg-accent-dark/60 p-6 rounded-lg border border-transparent hover:border-blue-200 dark:hover:border-blue-900 transition-colors">
+                                <h3 class="text-lg font-semibold text-gray-800 dark:text-white">Core Skills</h3>
+                                <p class="text-sm text-primary dark:text-blue-400 mt-1">UI/UX Design, Branding, Layout Design, Visual Communication, Typography</p>
+                            </div>
+                            <div class="bg-accent/60 dark:bg-accent-dark/60 p-6 rounded-lg border border-transparent hover:border-blue-200 dark:hover:border-blue-900 transition-colors">
+                                <h3 class="text-lg font-semibold text-gray-800 dark:text-white">Soft Skills</h3>
+                                <p class="text-sm text-primary dark:text-blue-400 mt-1">Attention to Detail, Collaboration, Time Management, Problem-Solving</p>
+                            </div>
+                        </div>
+                    </section>
+                    <div class="section-divider"></div>
+                    <section class="py-16 md:py-24" id="education">
+                        <div class="flex flex-col gap-4 text-center items-center pb-12">
+                            <span class="text-primary font-semibold">Learning</span>
+                            <h2 class="text-gray-900 dark:text-white text-3xl font-bold leading-tight tracking-[-0.015em]">Education</h2>
+                        </div>
+                        <div class="flex flex-col gap-8">
+                            <div class="flex items-start gap-5">
+                                <div class="flex size-10 items-center justify-center rounded-full bg-accent dark:bg-accent-dark text-primary">
+                                    <span class="material-symbols-outlined">school</span>
+                                </div>
+                                <div class="flex-1">
+                                    <h3 class="text-lg font-semibold text-gray-800 dark:text-white">Intermediate (Science)</h3>
+                                    <p class="text-sm text-text-light dark:text-gray-300 mt-1">Waqar Public Higher Secondary School & College, Khairpur Mirs</p>
+                                    <p class="text-xs text-text-light dark:text-gray-400 mt-2">Completed: 2025</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <footer class="py-16 md:py-24 text-center border-t border-gray-100 dark:border-gray-800" id="contact">
+                        <div class="flex flex-col gap-4 text-center items-center">
+                            <span class="text-primary font-semibold">Contact</span>
+                            <h2 class="text-3xl font-bold text-gray-900 dark:text-white">Let's Connect</h2>
+                            <p class="mt-2 max-w-lg mx-auto text-text-light dark:text-gray-400">I'm currently available for freelance work and open to discussing new projects. Feel free to reach out!</p>
+                        </div>
+                        <div class="mt-8">
+                            <a class="inline-block" href="mailto:javeria.danwer@example.com">
+                                <button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-6 bg-primary text-white text-base font-semibold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity">
+                                    <span class="truncate">javeria.danwer@example.com</span>
+                                </button>
+                            </a>
+                        </div>
+                        <div class="mt-12 flex justify-center gap-6">
+                            <a class="text-gray-400 dark:text-gray-500 hover:text-primary dark:hover:text-primary transition-colors" data-alt="LinkedIn Icon" href="#">
+                                <svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path clip-rule="evenodd" d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" fill-rule="evenodd"></path></svg>
+                            </a>
+                            <a class="text-gray-400 dark:text-gray-500 hover:text-primary dark:hover:text-primary transition-colors" data-alt="Dribbble Icon" href="#">
+                                <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10c.29 0 .58-.02.87-.05-.1-.32-.17-.65-.17-1 0-2.43 1.54-4.5 3.69-5.32.22-.76.31-1.55.31-2.34 0-3.87-3.13-7-7-7zm-1.63 7.85c.24-.13.49-.24.75-.34C9.53 10.15 8.18 11.23 7.37 12.5c.29-.02.58-.04.87-.04.79 0 1.54.16 2.24.45-.63-1.07-.94-2.28-.85-3.56zM12 14.15c-1.3 0-2.5-.42-3.48-1.15.48.33.99.6 1.52.82.72.3 1.48.48 2.26.48.24 0 .47-.02.7-.05-.2.34-.43.66-.7.95zm5.31-1.15c-1.11.33-2.28.5-3.48.5-.7 0-1.38-.1-2.03-.29.83-1.46 2.2-2.53 3.82-2.92.5.94.8 1.97.8 3.03 0 .2-.02.4-.05.6.3-.01.59-.02.87-.02.02 0 .04 0 .07 0z"></path></svg>
+                            </a>
+                            <a class="text-gray-400 dark:text-gray-500 hover:text-primary dark:hover:text-primary transition-colors" data-alt="Behance Icon" href="#">
+                                <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22 5.5h-5.5v-1h5.5v1zm-6.5 3h4.5v1h-4.5v-1zm1 3H22v1h-5.5v-1zM5.33 15.5H2v-6h3.33c1.9 0 2.92 1.03 2.92 2.98 0 1.92-1.02 3.02-2.92 3.02zm-.2-1h.2c1.33 0 1.92-.68 1.92-2.02 0-1.33-.59-1.98-1.92-1.98H3v4h2.13zM15.2 15.5h-3.13l-.33-1.5H9.67l-.33 1.5H6.2l3.2-6h2.53l3.27 6zm-2.1-2.5l-1-4.2-1 4.2h2z"></path></svg>
+                            </a>
+                        </div>
+                        <p class="mt-12 text-sm text-gray-500 dark:text-gray-400">© 2024 Javeria Danwer. All rights reserved.</p>
+                    </footer>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
